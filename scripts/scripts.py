@@ -20,6 +20,10 @@ from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 import base64
 
+# Selenium Manager soll keine Nutzungsstatistik an plausible.io senden
+# (sonst erscheint bei fehlendem Netz eine Fehlermeldung in der Zellausgabe).
+os.environ.setdefault("SE_AVOID_STATS", "true")
+
 
 def create_map(middle, path, title, width=800, height=600, gpx_url=None, padding=None):
     """
