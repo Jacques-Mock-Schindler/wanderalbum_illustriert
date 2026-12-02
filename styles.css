@@ -1,1 +1,6 @@
 /* css styles */
+
+/* Erläuternder Text zu einem Bild: gleiche Farbe wie die Bildlegende */
+.bildtext {
+  color: hsl(210, 10.3448275862%, 47.7450980392%);
+}
