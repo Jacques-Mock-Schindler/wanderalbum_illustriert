@@ -74,6 +74,7 @@ pois = [
     ("Zervreila", 2731411.59, 1162342.87, "Alter Zervreilaweg: Vals - Gadastatt"),
     ("Dreibündenstein", 2756264.81, 1185190.68, "Brambrüesch - Dreibündenstein - Feldis"),
     ("Igis", 2762418.54, 1197235.90, "Igis - Chur"),
+    ("Monte Brè", 2719629.07, 1096018.04, "Lugano - Gandria - Monte Brè"),
 ]
 
 # POIs auf der Karte anzeigen
